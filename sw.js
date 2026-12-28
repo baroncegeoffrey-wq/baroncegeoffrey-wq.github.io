@@ -1,5 +1,5 @@
 // Service worker minimal : coque de l'app en cache, données toujours en direct.
-const CACHE = "plus-ultra-v1";
+const CACHE = "plus-ultra-v2";
 const SHELL = ["/", "/banner.jpg", "/icon-192.png", "/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
